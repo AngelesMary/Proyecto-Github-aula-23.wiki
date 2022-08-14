@@ -20,16 +20,16 @@ Cabe aclarar que para elaborar dichas páginas no se había pedido consentimient
 
 2) Si la respuesta a la pregunta anterior fue contestada afirmativamente, responde: ¿qué leyes, decretos y/o normas aprendidas pueden haber sido vulneradas?
 
-  Atenta contra el delito de la libertad y la ley de protección de datos personales (ley 25326).
+   Atenta contra el delito al Acceso a la base de datos y la Ley de Protección de Datos Personales (ley 25326).
 
 3) Si tú fueras uno de los dueños de los animalitos fotografiados cuyos datos personales fueron expuestos; ¿dónde podrías denunciarlos y por qué?
 
-   Lo sucedido debe denunciarse en la oficina especializada en ciberdelitos del ministerio publico fiscal, para que 
-   tomen las acciones correspondientes.
+   Lo sucedido debe denunciarse en la oficina especializada en ciberdelitos del ministerio público fiscal,ya que es 
+   un delito informático y está en todo su derecho hacerlo.
 
 4) Fundamente quién o quiénes  serían a tu criterio el/los  responsables de la publicación y de los datos allí contenidos: ¿el dueño de la veterinaria? ¿El programador que hizo la página web?, ¿Los dueños de los animalitos por brindar sus datos a la Veterinaria? ¿el servidor? y ¿Qué responsabilidad le correspondería a cada uno de ellos?.
 
-  Según nuestro criterio, consideramos que la culpa es tanto del dueño como del programador. En el caso del dueño 
-  brindo informacion personal de sus clientes y el programador debía informarle al dueño la exposición de dichos 
-  datos.
+   Según nuestro criterio, consideramos que la culpa es tanto del dueño como del programador. En el caso del dueño 
+   brindo informacion personal de sus clientes y el programador debía informarle al dueño la exposición de dichos 
+   datos.
 
