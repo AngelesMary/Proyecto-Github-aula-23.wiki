@@ -1,6 +1,6 @@
-* Leer el siguiente caso práctico y a continuación respondan las preguntas formuladas de manera GRUPAL.
+Leer el siguiente caso práctico y a continuación respondan las preguntas formuladas de manera GRUPAL.
 
-1 Caso Práctico: El Sr. Julián Almada, es dueño de una “Veterinaria y peluquería canina” en Córdoba y contrata los servicios de un programador web, para  que cree una página web con el fin de promocionar su negocio.
+1-Caso Práctico: El Sr. Julián Almada, es dueño de una “Veterinaria y peluquería canina” en Córdoba y contrata los servicios de un programador web, para  que cree una página web con el fin de promocionar su negocio.
 
 En la misma le pidió al programador que subiera algunas fotos de algunas mascotas que habían sido atendidas en su veterinaria o en la peluquería canina. Para ello  le dio al programador las fichas de las mascotas , donde estaba la foto de algunos de ellos y  los datos de sus dueños.
 
@@ -14,8 +14,8 @@ Cabe aclarar que para elaborar dichas páginas no se había pedido consentimient
 
 1) Comenta y/o fundamenta: ¿consideras que se ha cometido alguna infracción o algún delito?.
 
-  Consideramos que si configura un delito, al exponer públicamente los datos personales de los clientes,sin el 
-  consentimiento de los mismos.
+   Consideramos que si configura un delito, al exponer públicamente los datos personales de los clientes,sin el 
+   consentimiento de los mismos.
   
 
 2) Si la respuesta a la pregunta anterior fue contestada afirmativamente, responde: ¿qué leyes, decretos y/o normas aprendidas pueden haber sido vulneradas?
